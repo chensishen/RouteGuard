@@ -1,0 +1,16 @@
+# Build output
+.build/
+.swiftpm/
+dist/
+
+# macOS
+.DS_Store
+
+# Backups / local state
+*.routeguard.bak
+*.bak
+
+# Editors
+.vscode/
+.idea/
+*.xcuserstate
